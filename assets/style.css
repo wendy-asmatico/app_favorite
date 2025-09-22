@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+
+}
+
+header {
+    font-size: 20px;
+    padding: 20px;
+    text-align: center;
+    background-color: #232121ff;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    gap: 25%
+}
+
+body {
+    background-color: #232121ff;
+
+}
+
+/* Conteneur principal */
+.container {
+  display: flex;               
+  justify-content: space-around;
+  align-items: stretch;         
+  gap: 20px;                   
+  padding: 20px;
+  height: 90vh; 
+  box-sizing: border-box;
+}
+
+/* Chaque carte */
+.card {
+  flex: 1;                     
+  width: 30vw;               
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;       /* image + texte en colonne */
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.card img {
+  margin: 0 auto 15px;
+  width: 25vw;
+  height: 35vh;
+}
+
+.card a {
+  text-decoration: none;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: #ba3838;
+  color: white;
+  font-weight: bold;
+}
+
+.card a:hover {
+  background-color: #712b2bff ;
+}
+
+.card h2 {
+  font-size: 60px;
+}
+
+.card p {
+  padding: 10px;
+}
+
+/* Responsive (mobile/tablette) */
+@media (max-width: 900px) { 
+  .card {
+    width: 70vw;
+  }
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+}
+
+@media (max-width: 450px) {
+  .card {
+    width: 90vw;
+  }
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card img {
+  width: 40vw;
+  height: 20vh;
+}
+
+
+
+}
+
+#card_delivroo {
+    background: #00CCBC;
+    }
+
+#card_discord {
+    background: #5765F2;
+    }
+
+#card_kindle {
+    background: #F5F5F5;
+    }
+
+  .main_delivroo {
+    background: url("fond_delivroo.png") repeat;
+  }
+
+  /* DELIVROO */
+
+.banniere_delivroo {
+    width: 100vw;
+    height: 45vh;
+  }
+
+  .section_deliveroo {
+padding: 50px 20px;
+width: 70vw;
+margin: 20px auto;
+background-color: rgba(255, 255, 255, 0.07)
+}
+
+.card_pres {
+background-color: #00CCBC;
+color: white;
+padding: 20px;
+border-radius: 12px;
+margin-bottom: 20px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+section h2 {
+color: #00CCBC;
+margin-bottom: 20px;
+}
+
+.btn {
+display: inline-block;
+background-color: #00CCBC;
+color: #fff;
+padding: 12px 24px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+margin-top: 20px;
+}
+
+.btn:hover {
+background-color: #056e65ff;
+}
+
+
+/* DISCORD */
+
+  .section_discord {
+padding: 30px 20px;
+width: 70vw;
+margin: 20px auto;
+}
+
+.card_discord {
+background-color: #2A2A40;
+color: white;
+padding: 20px;
+border-radius: 12px;
+margin-bottom: 20px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.titre_discord {
+color: #5865F2;
+margin-bottom: 20px;
+}
+
+.banniere_discord {
+    width: 100vw;
+  }
+
+
+.btn_discord {
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #5865F2;
+}
+
+.btn_discord:hover {
+  background-color: #2A2A40;
+}
+
+.btn_discord a {
+  color: white;
+  text-decoration: none;
+}
+
+
+  /*Kindle */
+
+  .section_kindle {
+padding: 30px 20px;
+width: 70vw;
+margin: 20px auto;
+}
+
+  .banniere_kindle {
+    height: 400px;
+    width: 100vw;
+  }
+
+  .card_kindle {
+background-color: #90C2D9;
+color: black;
+padding: 20px;
+border-radius: 12px;
+margin-bottom: 20px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.section_kindle h2 {
+color: #69A6C4;
+margin-bottom: 20px;
+}
+
+.section_kindle .pres_photo {
+    display: flex;           
+    gap: 20px;               
+    align-items: flex-start; 
+}
+
+.card_kindle {
+    flex: 1;                 
+}
+
+.liseuse {
+    max-width: 300px;  
+    height: auto;            
+    flex-shrink: 0;          
+}
+
+.btn_liste {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.btn_kindle {
+background-color: #3587B6;
+color: #fff;
+padding: 12px 24px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+margin-top: 20px;
+}
+
+.btn_kindle:hover {
+background-color:rgba(16, 58, 83, 1);
+}
+
+.capture {
+  width: 60vw;
+}
+
+
+@media (max-width: 768px) {
+    .section_kindle .pres_photo {
+        flex-direction: column; 
+        align-items: center;    
+    }
+
+    .liseuse {
+        width: 80%;          
+    }
+
+    .btn_liste {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+    }
+}
